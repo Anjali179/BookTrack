@@ -55,6 +55,9 @@ The project uses three main tables:
 - **students** – Stores student information.
 - **borrow_records** – Maintains book borrowing and return records.
 
+## Project Structure
+
+```text
 BookTrack/
 │
 ├── database/
@@ -75,26 +78,36 @@ BookTrack/
 ├── .env.example
 ├── .gitignore
 └── README.md
+```
+
 ## Installation and Execution
 
 1. Clone or download the repository.
 
 2. Install the required Python packages:
 
+   ```bash
    pip install -r requirements.txt
+   ```
 
 3. Open MySQL Workbench and execute the SQL script:
-   database/booktrack.sql
 
-4. Create a local .env file using .env.example as a reference and configure your MySQL credentials.
+   `database/booktrack.sql`
+
+4. Create a local `.env` file using `.env.example` as a reference and configure your MySQL credentials.
 
 5. Run the Streamlit application:
 
+   ```bash
    streamlit run app.py
+   ```
 
 6. Alternatively, run the terminal application:
 
+   ```bash
    python main.py
+   ```
+
 ## Project Objective
 
 To demonstrate the integration of Python programming, SQL database management, data manipulation, analytical queries, and data visualization in a practical library management application.
