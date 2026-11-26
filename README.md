@@ -11,6 +11,7 @@ BookTrack is a Python and MySQL-based Library Management and Analytics System de
 - MySQL Connector
 - Pandas
 - Matplotlib
+- Streamlit
 
 ## Features
 
@@ -54,10 +55,11 @@ The project uses three main tables:
 - **students** – Stores student information.
 - **borrow_records** – Maintains book borrowing and return records.
 
-## Project Structure
-
-```text
 BookTrack/
+│
+├── database/
+│   └── booktrack.sql
+│
 ├── database.py
 ├── validation.py
 ├── books.py
@@ -67,24 +69,32 @@ BookTrack/
 ├── pandas_analysis.py
 ├── visualization.py
 ├── main.py
+├── app.py
+├── style.css
 ├── requirements.txt
-├── README.md
-└── .gitignore
-```
-
+├── .env.example
+├── .gitignore
+└── README.md
 ## Installation and Execution
 
 1. Clone or download the repository.
+
 2. Install the required Python packages:
 
-   `pip install -r requirements.txt`
+   pip install -r requirements.txt
 
-3. Create the MySQL database and tables using the SQL setup provided in the project.
-4. Configure your database credentials in a local `.env` file.
-5. Run the application:
+3. Open MySQL Workbench and execute the SQL script:
+   database/booktrack.sql
 
-   `python main.py`
+4. Create a local .env file using .env.example as a reference and configure your MySQL credentials.
 
+5. Run the Streamlit application:
+
+   streamlit run app.py
+
+6. Alternatively, run the terminal application:
+
+   python main.py
 ## Project Objective
 
 To demonstrate the integration of Python programming, SQL database management, data manipulation, analytical queries, and data visualization in a practical library management application.
