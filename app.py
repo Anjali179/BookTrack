@@ -144,18 +144,17 @@ if page == "Dashboard":
 
     # METRICS
 
-    col1, col2, col3, col4 = st.columns(4)
 
+    col1, col2, col3, col4, col5, col6, col7 = st.columns(7)
+    
     col1.metric("Book Titles", total_books)
     col2.metric("Total Copies", int(total_copies))
     col3.metric("Available Copies", int(available_copies))
     col4.metric("Borrowed Copies", int(borrowed_copies))
-
-    col5, col6, col7 = st.columns(3)
-
     col5.metric("Total Students", total_students)
     col6.metric("Active Borrowings", active_borrowings)
     col7.metric("Overdue Books", overdue_count)
+    
 
     st.divider()
 
@@ -1074,15 +1073,12 @@ elif page == "Analytics & Reports":
         if not records_df.empty else 0
     )
 
-    col1, col2, col3, col4 = st.columns(4)
+    col1, col2, col3, col4, col5, col6, col7 = st.columns(7)
 
     col1.metric("Book Titles", total_titles)
     col2.metric("Total Copies", int(total_copies))
     col3.metric("Available Copies", int(available_copies))
     col4.metric("Total Borrowings", total_borrowings)
-
-    col5, col6, col7 = st.columns(3)
-
     col5.metric("Registered Students", len(students_df))
     col6.metric("Active Borrowings", active_count)
     col7.metric("Returned Books", returned_count)
